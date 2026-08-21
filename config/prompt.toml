@@ -1,0 +1,13 @@
+# Prompt settings used by prompt.sh.
+# Values are read with a small section-aware reader in lib/format.sh.
+
+[layout]
+time_format = "%H:%M:%S"
+line1_prefix = "┌─"
+line2_prefix = "└─"
+separator = " "
+max_dir_chars = 48
+
+[colors]
+time = "36"
+directory = "32"
